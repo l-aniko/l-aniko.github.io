@@ -1,13 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{'analytics_storage':'denied','ad_storage':'denied','ad_user_data':'denied','ad_personalization':'denied'});</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-JGWVMMJHGT"></script>
-<script>gtag('js',new Date());gtag('config','G-JGWVMMJHGT');</script>
   <meta charset="UTF-8" />
+  <!-- Analytics consent (Basic Consent Mode): GA loads only after "Accept analytics" -->
+  <script src="/consent.js"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Annual CO₂ Emission — Data Visualization project by Anikó Lukácsovics." />
-  <title>Annual CO₂ Emission — Anikó Lukácsovics</title>
+  <title>Annual CO₂ Emission — Data Visualization by Anikó Lukácsovics | LANIKOWORKS</title>
+  <meta name="description" content="A data visualization and information design project by Anikó Lukácsovics on long-term CO₂ emission patterns across countries, built with Excel, Tableau and Adobe InDesign." />
+  <link rel="canonical" href="https://lanikoworks.com/co2-emission.html" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="LANIKOWORKS" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Annual CO₂ Emission — Data Visualization by Anikó Lukácsovics | LANIKOWORKS" />
+  <meta property="og:description" content="A data visualization and information design project by Anikó Lukácsovics on long-term CO₂ emission patterns across countries, built with Excel, Tableau and Adobe InDesign." />
+  <meta property="og:url" content="https://lanikoworks.com/co2-emission.html" />
+  <meta property="og:image" content="https://lanikoworks.com/og-co2-emission.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="The Annual CO₂ Emission poster with a country-by-year emission heatmap and sector breakdown" />
+  <meta property="article:author" content="https://lanikoworks.com/about.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Annual CO₂ Emission — Data Visualization by Anikó Lukácsovics | LANIKOWORKS" />
+  <meta name="twitter:description" content="A data visualization and information design project by Anikó Lukácsovics on long-term CO₂ emission patterns across countries, built with Excel, Tableau and Adobe InDesign." />
+  <meta name="twitter:image" content="https://lanikoworks.com/og-co2-emission.jpg" />
+  <meta name="twitter:image:alt" content="The Annual CO₂ Emission poster with a country-by-year emission heatmap and sector breakdown" />
+
+  <!-- Structured data: WebSite · Person · ProfilePage / CreativeWork (linked by @id) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://lanikoworks.com/#website",
+        "url": "https://lanikoworks.com/",
+        "name": "LANIKOWORKS"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lanikoworks.com/#person",
+        "name": "Anikó Lukácsovics",
+        "url": "https://lanikoworks.com/about.html"
+      },
+      {
+        "@type": "CreativeWork",
+        "@id": "https://lanikoworks.com/co2-emission.html#work",
+        "name": "Annual CO₂ Emission",
+        "genre": "Data visualization",
+        "description": "A data visualization and information design project by Anikó Lukácsovics on long-term CO₂ emission patterns across countries, built with Excel, Tableau and Adobe InDesign.",
+        "url": "https://lanikoworks.com/co2-emission.html",
+        "image": "https://lanikoworks.com/og-co2-emission.jpg",
+        "inLanguage": "en",
+        "keywords": [
+          "Data visualization",
+          "Information design",
+          "CO₂ emissions",
+          "Tableau",
+          "Excel",
+          "Adobe InDesign"
+        ],
+        "author": {
+          "@id": "https://lanikoworks.com/#person"
+        },
+        "creator": {
+          "@id": "https://lanikoworks.com/#person"
+        },
+        "isPartOf": {
+          "@id": "https://lanikoworks.com/#website"
+        },
+        "mainEntityOfPage": "https://lanikoworks.com/co2-emission.html",
+        "citation": [
+          "Our World in Data — historical CO₂ emissions data",
+          "Worldometer — population data"
+        ]
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root{
@@ -454,7 +528,7 @@
     }
   
 .consent-banner{position:fixed;left:24px;right:24px;bottom:24px;z-index:9999;display:none;max-width:760px;margin:0 auto;padding:20px 22px;background:var(--card);border:1px solid var(--ink);box-shadow:0 12px 40px rgba(21,21,21,.12)}
-.consent-banner.is-visible{display:block}.consent-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}.consent-copy{max-width:470px;font-size:13px;color:#373532}.consent-copy strong{display:block;margin-bottom:5px;color:var(--ink);font-size:14px}.consent-actions{display:flex;gap:10px;flex-shrink:0}.consent-btn{border:1px solid var(--ink);padding:10px 14px;font:inherit;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--ink)}.consent-btn.accept{background:var(--ink);color:var(--paper)}
+.consent-banner.is-visible{display:block}.consent-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}.consent-copy{max-width:470px;font-size:13px;color:#373532}.consent-copy strong{display:block;margin-bottom:5px;color:var(--ink);font-size:14px}.consent-copy a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;white-space:nowrap}.consent-copy a:hover{color:var(--ink)}.consent-actions{display:flex;gap:10px;flex-shrink:0}.consent-btn{border:1px solid var(--ink);padding:10px 14px;font:inherit;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--ink)}.consent-btn.accept{background:var(--ink);color:var(--paper)}
 @media(max-width:680px){.consent-banner{left:15px;right:15px;bottom:15px}.consent-inner{align-items:stretch;flex-direction:column;gap:16px}.consent-actions{flex-wrap:wrap}}
 
 
@@ -465,16 +539,16 @@
 </head>
 
 <body>
-<div class="consent-banner" id="analytics-consent" role="dialog" aria-live="polite" aria-label="Analytics preferences"><div class="consent-inner"><div class="consent-copy"><strong>Analytics preferences</strong>I use Google Analytics to understand how visitors use this portfolio. Analytics is optional and is disabled unless you accept it.</div><div class="consent-actions"><button class="consent-btn" id="necessary-only" type="button">Only necessary</button><button class="consent-btn accept" id="accept-analytics" type="button">Accept analytics</button></div></div></div>
+<div class="consent-banner" id="analytics-consent" role="dialog" aria-live="polite" aria-label="Analytics preferences"><div class="consent-inner"><div class="consent-copy"><strong>Analytics preferences</strong>I use Google Analytics to understand how visitors use this portfolio. Analytics is optional and is disabled unless you accept it. <a class="consent-link" href="/privacy.html">Privacy Policy</a></div><div class="consent-actions"><button class="consent-btn" id="necessary-only" type="button">Only necessary</button><button class="consent-btn accept" id="accept-analytics" type="button">Accept analytics</button></div></div></div>
 
   <header>
     <div class="shell nav">
 
-      <a class="brand" href="index.html">
+      <a class="brand" href="/">
         ANIKÓ LUKÁCSOVICS / PORTFOLIO
       </a>
 
-      <a class="back" href="index.html#visual">
+      <a class="back" href="/#visual">
         ← Back to Visual Communication
       </a>
 
@@ -794,6 +868,7 @@
 
       
         <a href="https://github.com/l-aniko" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.behance.net/lanikoworks" target="_blank" rel="noopener noreferrer">Behance</a>
         <a href="privacy.html">Privacy Policy</a>
         <button type="button" class="footer-cookie-settings" data-cookie-settings>Cookie Settings</button>
 </div>
@@ -804,45 +879,6 @@
 
 
 
-<script>
-(function () {
-  const banner = document.getElementById('analytics-consent');
-  const accept = document.getElementById('accept-analytics');
-  const necessary = document.getElementById('necessary-only');
-  const key = 'portfolio_analytics_consent';
-  if (!banner || !accept || !necessary) return;
-
-  function choice() {
-    try { return localStorage.getItem(key); } catch (error) { return null; }
-  }
-  function setChoice(value) {
-    try { localStorage.setItem(key, value); } catch (error) {}
-    window.dataLayer = window.dataLayer || [];
-    if (typeof window.gtag === 'function') {
-      window.gtag('consent', 'update', { analytics_storage: value });
-    } else {
-      window.dataLayer.push(['consent', 'update', { analytics_storage: value }]);
-    }
-    banner.classList.remove('is-visible');
-  }
-  const saved = choice();
-  if (saved === 'granted' || saved === 'denied') {
-    if (saved === 'granted') {
-      if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'granted' });
-    }
-  } else {
-    banner.classList.add('is-visible');
-  }
-  accept.addEventListener('click', function () { setChoice('granted'); });
-  necessary.addEventListener('click', function () { setChoice('denied'); });
-  document.querySelectorAll('[data-cookie-settings]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      banner.classList.add('is-visible');
-      accept.focus({ preventScroll: true });
-    });
-  });
-})();
-</script>
 
 </body>
 </html>

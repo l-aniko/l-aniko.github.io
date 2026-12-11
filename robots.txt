@@ -1,0 +1,15 @@
+# lanikoworks.com — applies to the whole domain, including /sakura-after-dark/
+
+# OpenAI training crawler: not allowed
+User-agent: GPTBot
+Disallow: /
+
+# OpenAI search crawler (ChatGPT search): allowed
+User-agent: OAI-SearchBot
+Allow: /
+
+# All other crawlers (Googlebot, Bingbot, etc.): allowed
+User-agent: *
+Allow: /
+
+Sitemap: https://lanikoworks.com/sitemap.xml

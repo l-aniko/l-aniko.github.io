@@ -1,27 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Consent Mode: analytics denied by default -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied'
-    });
-  </script>
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGWVMMJHGT"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-JGWVMMJHGT');
-  </script>
-
 <meta charset="UTF-8">
+  <!-- Analytics consent (Basic Consent Mode): GA loads only after "Accept analytics" -->
+  <script src="/consent.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy — Lanikoworks</title>
+<title>Privacy Policy | LANIKOWORKS</title>
+<meta name="description" content="How personal information is processed on lanikoworks.com, the portfolio of Anikó Lukácsovics, including optional Google Analytics that runs only with consent." />
+<link rel="canonical" href="https://lanikoworks.com/privacy.html" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="LANIKOWORKS" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="Privacy Policy | LANIKOWORKS" />
+<meta property="og:description" content="How personal information is processed on lanikoworks.com, the portfolio of Anikó Lukácsovics, including optional Google Analytics that runs only with consent." />
+<meta property="og:url" content="https://lanikoworks.com/privacy.html" />
+<meta property="og:image" content="https://lanikoworks.com/og-home.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Three portfolio works by Anikó Lukácsovics: the Clean Water typographic poster, a Sakura After Dark poster on a display stand and Deli’s vegan ice cream branding" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Privacy Policy | LANIKOWORKS" />
+<meta name="twitter:description" content="How personal information is processed on lanikoworks.com, the portfolio of Anikó Lukácsovics, including optional Google Analytics that runs only with consent." />
+<meta name="twitter:image" content="https://lanikoworks.com/og-home.jpg" />
+<meta name="twitter:image:alt" content="Three portfolio works by Anikó Lukácsovics: the Clean Water typographic poster, a Sakura After Dark poster on a display stand and Deli’s vegan ice cream branding" />
 <style>
 :root{
   --paper:#f4f1ea; --ink:#151515; --muted:#6e6b66; --line:#c9c5bd;
@@ -95,7 +101,7 @@ footer{padding:44px 0 72px}
 .consent-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .consent-copy{max-width:470px;font-size:13px;color:#373532}
 .consent-copy strong{display:block;margin-bottom:5px;color:var(--ink);font-size:14px}
-.consent-actions{display:flex;gap:10px;flex-shrink:0}
+.consent-copy a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;white-space:nowrap}.consent-copy a:hover{color:var(--ink)}.consent-actions{display:flex;gap:10px;flex-shrink:0}
 .consent-btn{appearance:none;border:1px solid var(--ink);padding:10px 14px;font:inherit;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--ink)}
 .consent-btn.accept{background:var(--ink);color:var(--paper)}
 @media(max-width:680px){.consent-banner{left:15px;right:15px;bottom:15px}.consent-inner{align-items:stretch;flex-direction:column;gap:16px}.consent-actions{flex-wrap:wrap}}
@@ -117,7 +123,7 @@ footer{padding:44px 0 72px}
 <body>
 <div class="consent-banner" id="analytics-consent" role="dialog" aria-live="polite" aria-label="Analytics preferences">
   <div class="consent-inner">
-    <div class="consent-copy"><strong>Analytics preferences</strong>I use Google Analytics to understand how visitors use this portfolio. Analytics is optional and is disabled unless you accept it.</div>
+    <div class="consent-copy"><strong>Analytics preferences</strong>I use Google Analytics to understand how visitors use this portfolio. Analytics is optional and is disabled unless you accept it. <a class="consent-link" href="/privacy.html">Privacy Policy</a></div>
     <div class="consent-actions">
       <button class="consent-btn" id="necessary-only" type="button">Only necessary</button>
       <button class="consent-btn accept" id="accept-analytics" type="button">Accept analytics</button>
@@ -126,21 +132,28 @@ footer{padding:44px 0 72px}
 </div>
 
 
-<header><div class="shell nav"><a class="brand" href="index.html">ANIKÓ LUKÁCSOVICS / PORTFOLIO</a><nav class="navlinks" aria-label="Primary navigation"><a href="index.html">Portfolio</a><a href="about.html">About</a></nav></div></header>
+<header><div class="shell nav"><a class="brand" href="/">ANIKÓ LUKÁCSOVICS / PORTFOLIO</a><nav class="navlinks" aria-label="Primary navigation"><a href="/">Portfolio</a><a href="about.html">About</a></nav></div></header>
 <main class="shell privacy-main">
-  <div class="eyebrow">Lanikoworks / Information</div>
+  <div class="eyebrow">LANIKOWORKS / Information</div>
   <h1>Privacy Policy.</h1>
-  <p class="updated">Last updated: 30 October 2026</p>
+  <p class="updated">Last updated: 11 December 2026</p>
   <p>This notice explains how personal information may be processed when you visit lanikoworks.com or contact me. This is a personal professional portfolio maintained by Anikó Lukácsovics.</p>
   <h2>1. Who operates this site?</h2>
-  <p>Anikó Lukácsovics (Lanikoworks). For privacy enquiries, contact <a href="mailto:aniko.lukacsovics@gmail.com">aniko.lukacsovics@gmail.com</a>.</p>
+  <p>Anikó Lukácsovics (LANIKOWORKS). For privacy enquiries, contact <a href="mailto:aniko.lukacsovics@gmail.com">aniko.lukacsovics@gmail.com</a>.</p>
   <h2>2. Website hosting</h2>
   <p>This website is hosted using GitHub Pages, a service of GitHub, Inc. When you access the website, technical connection information, such as an IP address, may be processed by the hosting provider to deliver the site and maintain security. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">GitHub’s privacy statement</a>.</p>
   <h2>3. Optional Google Analytics</h2>
-  <p>This site uses Google Analytics 4 (measurement ID G-JGWVMMJHGT) to understand visits and interactions. Analytics storage is denied by default through Google Consent Mode, and you can choose “Only necessary” or “Accept analytics” in the consent panel. Google’s tag is currently loaded with denied storage by default; this configuration can still allow limited, cookie-free signals to be sent to Google before consent. Consent can be changed later using “Cookie Settings” below.</p>
+  <p>This site and the Sakura After Dark app (lanikoworks.com/sakura-after-dark/) use Google Analytics 4 (measurement ID G-JGWVMMJHGT) to understand visits and interactions, but only if you choose “Accept analytics” in the consent panel. Until you make a choice, and if you choose “Only necessary”, the Google Analytics tag is not loaded and no analytics data is sent to Google.</p>
+  <p>If you accept, Google Analytics records page views, scrolling, clicks on links to other websites, interactions with embedded videos and file downloads. Site search and form interactions are not collected. Google Analytics also collects general device and location information, such as browser, operating system, screen size, language and approximate location (for example country and city) derived from your IP address.</p>
+  <p>Advertising features are disabled: advertising storage, ad user data, ad personalisation and Google signals are switched off, both on this site and in the Google Analytics settings.</p>
+  <p>When analytics is accepted, Google Analytics sets two first-party cookies on lanikoworks.com, <code>_ga</code> and <code>_ga_JGWVMMJHGT</code>, to distinguish visitors and sessions. They are set to expire after up to 2 years; current browsers, including Chrome, limit cookie lifetime to a maximum of 400 days (about 13 months). The expiry is renewed on each visit while analytics consent is active.</p>
+  <p>Analytics data that has already been collected is retained in Google Analytics for 14 months and then deleted automatically. The retention period is not extended by later visits. Aggregated, non-identifying reports may remain available after that period.</p>
+  <p>These periods are separate: your consent choice is valid for 6 months (see section 4), the analytics cookies in your browser last up to 400 days, but are deleted earlier if you withdraw consent or when your choice expires and you next visit the site, and data already collected is kept in Google Analytics for 14 months.</p>
+  <p>You can withdraw consent at any time with “Cookie Settings” at the bottom of every page, or in the Sources &amp; credits section of the Sakura After Dark app. Choosing “Only necessary” stops analytics immediately and deletes these cookies, and Google Analytics is not loaded on later visits while that choice is valid. Withdrawing consent does not remove data that was collected earlier; it is deleted at the end of the 14-month retention period, or earlier on request (see section 7).</p>
+  <p>Google processes analytics data on my behalf under the Google Ads Data Processing Terms, which I have accepted. In the Google Analytics account data-sharing settings, “Modelling contributions &amp; business insights” and “Technical support” are enabled, which allows Google to use the data in aggregated form to improve its modelling and to access the account when support is needed. “Google products &amp; services” and “Recommendations for your business” are disabled.</p>
   <p>Where consent is required, the intended legal basis for optional analytics storage is your consent (GDPR Article 6(1)(a)). Analytics data may be processed by Google according to its service settings and terms. More information: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
   <h2>4. Remembering your choice</h2>
-  <p>Your analytics choice is saved in your browser’s local storage under the key <code>portfolio_analytics_consent</code>, so the site can remember your preference. This is used to manage your choice, not to build an advertising profile. You can update it at any time with the “Cookie Settings” control.</p>
+  <p>Your analytics choice is saved in your browser’s local storage under the key <code>portfolio_analytics_consent</code>, so the site can remember your preference. The same choice applies across lanikoworks.com, including the Sakura After Dark app. Your choice, whether you accept or decline analytics, is valid for 6 months, unless you change it earlier or clear your browser’s site data. After 6 months the consent panel is shown again, and Google Analytics is not loaded until you make a new choice. This is used to manage your choice, not to build an advertising profile. You can update it at any time with the “Cookie Settings” control.</p>
   <h2>5. Email enquiries</h2>
   <p>If you contact me by email, I use the information you provide to read and respond to your message and any related correspondence. Depending on the nature of your enquiry, processing may be based on legitimate interests (GDPR Article 6(1)(f)) or steps taken at your request before entering into a contract (Article 6(1)(b)). Messages are kept only as long as reasonably needed for the enquiry, related obligations or legitimate record-keeping.</p>
   <h2>6. Data sharing and international services</h2>
@@ -149,7 +162,7 @@ footer{padding:44px 0 72px}
   <p>Where GDPR applies, you may have rights to request access, correction, deletion or restriction, object to certain processing, and withdraw consent at any time without affecting earlier lawful processing. You may also complain to the competent supervisory authority, including Hungary’s <a href="https://www.naih.hu/" target="_blank" rel="noopener noreferrer">NAIH</a>. To make a request, email the address above.</p>
   <h2>8. Changes</h2>
   <p>I may update this policy as the website develops. The last updated date at the top identifies the current version.</p>
-  <p><a href="index.html">← Back to portfolio</a></p>
+  <p><a href="/">← Back to portfolio</a></p>
 </main>
 <footer>
   <div class="shell footer-grid">
@@ -162,51 +175,13 @@ footer{padding:44px 0 72px}
       <a href="mailto:aniko.lukacsovics@gmail.com">Email</a>
     
         <a href="https://github.com/l-aniko" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.behance.net/lanikoworks" target="_blank" rel="noopener noreferrer">Behance</a>
         <a href="privacy.html">Privacy Policy</a>
         <button type="button" class="footer-cookie-settings" data-cookie-settings>Cookie Settings</button>
 </div>
   </div>
 </footer>
 
-<script>
-(function () {
-  const banner = document.getElementById('analytics-consent');
-  const accept = document.getElementById('accept-analytics');
-  const necessary = document.getElementById('necessary-only');
-  const key = 'portfolio_analytics_consent';
-  if (!banner || !accept || !necessary) return;
-
-  function choice() {
-    try { return localStorage.getItem(key); } catch (error) { return null; }
-  }
-  function setChoice(value) {
-    try { localStorage.setItem(key, value); } catch (error) {}
-    window.dataLayer = window.dataLayer || [];
-    if (typeof window.gtag === 'function') {
-      window.gtag('consent', 'update', { analytics_storage: value });
-    } else {
-      window.dataLayer.push(['consent', 'update', { analytics_storage: value }]);
-    }
-    banner.classList.remove('is-visible');
-  }
-  const saved = choice();
-  if (saved === 'granted' || saved === 'denied') {
-    if (saved === 'granted') {
-      if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'granted' });
-    }
-  } else {
-    banner.classList.add('is-visible');
-  }
-  accept.addEventListener('click', function () { setChoice('granted'); });
-  necessary.addEventListener('click', function () { setChoice('denied'); });
-  document.querySelectorAll('[data-cookie-settings]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      banner.classList.add('is-visible');
-      accept.focus({ preventScroll: true });
-    });
-  });
-})();
-</script>
 
 </body>
 </html>

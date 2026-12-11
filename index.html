@@ -1,29 +1,110 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Consent Mode: analytics denied by default -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied'
-    });
-  </script>
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGWVMMJHGT"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-JGWVMMJHGT');
-  </script>
-
   <meta charset="UTF-8" />
+  <!-- Analytics consent (Basic Consent Mode): GA loads only after "Accept analytics" -->
+  <script src="/consent.js"></script>
+  <script>document.documentElement.classList.add('js')</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio — visual communication, data visualization, business analytics and process automation." />
-  <title>Portfolio — Visual Data & Automation</title>
+  <title>Anikó Lukácsovics — LANIKOWORKS | Financial Analytics, Data Visualization &amp; Automation</title>
+  <meta name="description" content="Portfolio of Anikó Lukácsovics, a Budapest-based lead financial analyst exploring the intersection of business analytics, data visualization, creative coding and process automation." />
+  <link rel="canonical" href="https://lanikoworks.com/" />
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+
+  <!-- Open Graph / social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LANIKOWORKS" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Anikó Lukácsovics — LANIKOWORKS | Financial Analytics, Data Visualization &amp; Automation" />
+  <meta property="og:description" content="Portfolio of Anikó Lukácsovics, a Budapest-based lead financial analyst exploring the intersection of business analytics, data visualization, creative coding and process automation." />
+  <meta property="og:url" content="https://lanikoworks.com/" />
+  <meta property="og:image" content="https://lanikoworks.com/og-home.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Three portfolio works by Anikó Lukácsovics: the Clean Water typographic poster, a Sakura After Dark poster on a display stand and Deli’s vegan ice cream branding" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Anikó Lukácsovics — LANIKOWORKS | Financial Analytics, Data Visualization &amp; Automation" />
+  <meta name="twitter:description" content="Portfolio of Anikó Lukácsovics, a Budapest-based lead financial analyst exploring the intersection of business analytics, data visualization, creative coding and process automation." />
+  <meta name="twitter:image" content="https://lanikoworks.com/og-home.jpg" />
+  <meta name="twitter:image:alt" content="Three portfolio works by Anikó Lukácsovics: the Clean Water typographic poster, a Sakura After Dark poster on a display stand and Deli’s vegan ice cream branding" />
+
+  <!-- Structured data: WebSite · Person · ProfilePage / CreativeWork (linked by @id) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://lanikoworks.com/#website",
+        "url": "https://lanikoworks.com/",
+        "name": "LANIKOWORKS",
+        "alternateName": "Lanikoworks",
+        "inLanguage": "en",
+        "publisher": {
+          "@id": "https://lanikoworks.com/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://lanikoworks.com/#person",
+        "name": "Anikó Lukácsovics",
+        "url": "https://lanikoworks.com/about.html",
+        "image": "https://lanikoworks.com/about-aniko.jpg",
+        "jobTitle": "Lead Financial Analyst",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Budapest",
+          "addressCountry": "HU"
+        },
+        "knowsAbout": [
+          "Financial analysis",
+          "Business analytics",
+          "Data visualization",
+          "Information design",
+          "Graphic design",
+          "Creative coding",
+          "Process automation"
+        ],
+        "sameAs": [
+          "https://github.com/l-aniko",
+          "https://www.linkedin.com/in/anikolukacsovics/",
+          "https://www.behance.net/lanikoworks"
+        ]
+      },
+      {
+        "@type": "CollectionPage",
+        "@id": "https://lanikoworks.com/#webpage",
+        "url": "https://lanikoworks.com/",
+        "name": "Anikó Lukácsovics — LANIKOWORKS",
+        "isPartOf": {
+          "@id": "https://lanikoworks.com/#website"
+        },
+        "about": {
+          "@id": "https://lanikoworks.com/#person"
+        },
+        "hasPart": [
+          {
+            "@id": "https://lanikoworks.com/clean-water.html#work"
+          },
+          {
+            "@id": "https://lanikoworks.com/co2-emission.html#work"
+          },
+          {
+            "@id": "https://lanikoworks.com/barabasi.html#work"
+          },
+          {
+            "@id": "https://lanikoworks.com/delis.html#work"
+          },
+          {
+            "@id": "https://lanikoworks.com/sakura-after-dark.html#work"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 
   <style>
     :root{
@@ -108,8 +189,10 @@
       color:var(--ink);
     }
 
+    /* 76vh, capped at its height on a 1366×768 screen (584px): the content is end-aligned and
+       size-capped, so on taller viewports the extra height only became empty space above it. */
     .hero{
-      min-height:76vh;
+      min-height:min(76vh,584px);
       display:grid;
       align-items:end;
       padding:72px 0 56px;
@@ -302,6 +385,43 @@
       opacity:.72;
     }
 
+    /* Card with two direct links (project + case study). Same frame and hover as
+       .project; the links replace the single arrow. */
+    .project-links{
+      display:flex;
+      flex-direction:column;
+      align-items:flex-end;
+      gap:6px;
+    }
+
+    .project-link{
+      font-size:13px;
+      color:var(--muted);
+      white-space:nowrap;
+      border-bottom:1px solid transparent;
+      transition:color .2s ease, border-color .2s ease;
+    }
+
+    .project-link-primary{
+      font-weight:700;
+      color:var(--ink);
+    }
+
+    .project-link:hover,
+    .project-link:focus-visible{
+      color:var(--ink);
+      border-bottom-color:currentColor;
+    }
+
+    .project-link-arrow{
+      display:inline-block;
+      transition:transform .22s ease;
+    }
+
+    .project-link:hover .project-link-arrow{
+      transform:translate(2px,-2px);
+    }
+
     .visual-project{
       position:relative;
       overflow:hidden;
@@ -392,13 +512,14 @@
       padding-bottom:3px;
     }
 
-    .reveal{
+    /* Only hidden when JS runs (html.js is set in <head>); without JS the sections stay visible. */
+    .js .reveal{
       opacity:0;
       transform:translateY(24px);
       transition:opacity .7s ease, transform .7s ease;
     }
 
-    .reveal.visible{
+    .js .reveal.visible{
       opacity:1;
       transform:none;
     }
@@ -408,14 +529,20 @@
         width:min(calc(100% - 30px),var(--max));
       }
 
+      /* Compact header: brand on the first row, all links in a left-aligned row below it
+         (wrapping to a second row only on narrow phones) instead of one link per line. */
       .nav{
         height:auto;
-        padding:18px 0;
-        align-items:flex-start;
+        padding:12px 0 11px;
+        flex-wrap:wrap;
+        align-items:baseline;
+        row-gap:8px;
       }
 
       .navlinks{
-        gap:12px;
+        width:100%;
+        justify-content:flex-start;
+        gap:5px 14px;
       }
 
       .hero{
@@ -468,7 +595,7 @@
       }
 
       .navlinks{
-        gap:9px;
+        gap:5px 12px;
       }
 
       h1{
@@ -486,6 +613,18 @@
       .project{
         min-height:84px;
         padding:17px;
+      }
+
+      .project-dual{
+        grid-template-columns:1fr;
+        gap:14px;
+      }
+
+      .project-links{
+        flex-direction:row;
+        flex-wrap:wrap;
+        align-items:baseline;
+        gap:8px 22px;
       }
     }
 
@@ -522,7 +661,7 @@
       color:var(--ink);
       font-size:14px;
     }
-    .consent-actions{
+    .consent-copy a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;white-space:nowrap}.consent-copy a:hover{color:var(--ink)}.consent-actions{
       display:flex;
       gap:10px;
       flex-shrink:0;
@@ -564,7 +703,7 @@
       <div class="consent-copy">
         <strong>Analytics preferences</strong>
         I use Google Analytics to understand how visitors use this portfolio.
-        Analytics is optional and is disabled unless you accept it.
+        Analytics is optional and is disabled unless you accept it. <a class="consent-link" href="/privacy.html">Privacy Policy</a>
       </div>
       <div class="consent-actions">
         <button class="consent-btn" id="necessary-only" type="button">Only necessary</button>
@@ -738,17 +877,23 @@
 
           <div class="project-stack">
 
-            <a class="project placeholder"
-               href="#"
-               onclick="return false;">
+            <!-- SAKURA AFTER DARK — two links: live app (primary) + case study (secondary) -->
 
-              <div>
-                <h3>Data visualization project</h3>
-                <p>Interactive · Visual storytelling</p>
+            <div class="project project-dual">
+
+              <div class="project-content">
+                <h3>Sakura After Dark — Interactive Data Story</h3>
+                <p>React · D3.js · Vite</p>
               </div>
 
-              <span class="arrow">↗</span>
-            </a>
+              <div class="project-links">
+                <a class="project-link project-link-primary"
+                   href="https://lanikoworks.com/sakura-after-dark/">Explore project <span class="project-link-arrow">↗</span></a>
+                <a class="project-link"
+                   href="https://lanikoworks.com/sakura-after-dark.html">View case study <span class="project-link-arrow">↗</span></a>
+              </div>
+
+            </div>
 
             <a class="project placeholder"
                href="#"
@@ -902,6 +1047,7 @@
         </a>
       
         <a href="https://github.com/l-aniko" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.behance.net/lanikoworks" target="_blank" rel="noopener noreferrer">Behance</a>
         <a href="privacy.html">Privacy Policy</a>
         <button type="button" class="footer-cookie-settings" data-cookie-settings>Cookie Settings</button>
 </div>
@@ -930,45 +1076,6 @@
 
 
 
-<script>
-(function () {
-  const banner = document.getElementById('analytics-consent');
-  const accept = document.getElementById('accept-analytics');
-  const necessary = document.getElementById('necessary-only');
-  const key = 'portfolio_analytics_consent';
-  if (!banner || !accept || !necessary) return;
-
-  function choice() {
-    try { return localStorage.getItem(key); } catch (error) { return null; }
-  }
-  function setChoice(value) {
-    try { localStorage.setItem(key, value); } catch (error) {}
-    window.dataLayer = window.dataLayer || [];
-    if (typeof window.gtag === 'function') {
-      window.gtag('consent', 'update', { analytics_storage: value });
-    } else {
-      window.dataLayer.push(['consent', 'update', { analytics_storage: value }]);
-    }
-    banner.classList.remove('is-visible');
-  }
-  const saved = choice();
-  if (saved === 'granted' || saved === 'denied') {
-    if (saved === 'granted') {
-      if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'granted' });
-    }
-  } else {
-    banner.classList.add('is-visible');
-  }
-  accept.addEventListener('click', function () { setChoice('granted'); });
-  necessary.addEventListener('click', function () { setChoice('denied'); });
-  document.querySelectorAll('[data-cookie-settings]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      banner.classList.add('is-visible');
-      accept.focus({ preventScroll: true });
-    });
-  });
-})();
-</script>
 
 </body>
 </html>

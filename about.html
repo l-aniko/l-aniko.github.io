@@ -1,27 +1,89 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Consent Mode: analytics denied by default -->
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('consent', 'default', {
-      'analytics_storage': 'denied',
-      'ad_storage': 'denied',
-      'ad_user_data': 'denied',
-      'ad_personalization': 'denied'
-    });
-  </script>
-
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JGWVMMJHGT"></script>
-  <script>
-    gtag('js', new Date());
-    gtag('config', 'G-JGWVMMJHGT');
-  </script>
-
 <meta charset="UTF-8">
+  <!-- Analytics consent (Basic Consent Mode): GA loads only after "Accept analytics" -->
+  <script src="/consent.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About — Anikó Lukácsovics</title>
+<title>About Anikó Lukácsovics — Lead Financial Analyst | LANIKOWORKS</title>
+<meta name="description" content="Anikó Lukácsovics is a Budapest-based lead financial analyst whose work combines business analytics with data visualization, graphic design, coding and process automation." />
+<link rel="canonical" href="https://lanikoworks.com/about.html" />
+<link rel="icon" href="/favicon.ico" sizes="48x48" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+
+<!-- Open Graph / social sharing -->
+<meta property="og:type" content="profile" />
+<meta property="og:site_name" content="LANIKOWORKS" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="About Anikó Lukácsovics — Lead Financial Analyst | LANIKOWORKS" />
+<meta property="og:description" content="Anikó Lukácsovics is a Budapest-based lead financial analyst whose work combines business analytics with data visualization, graphic design, coding and process automation." />
+<meta property="og:url" content="https://lanikoworks.com/about.html" />
+<meta property="og:image" content="https://lanikoworks.com/about-aniko.jpg" />
+<meta property="og:image:width" content="360" />
+<meta property="og:image:height" content="450" />
+<meta property="og:image:alt" content="Portrait of Anikó Lukácsovics" />
+<meta property="profile:first_name" content="Anikó" />
+<meta property="profile:last_name" content="Lukácsovics" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="About Anikó Lukácsovics — Lead Financial Analyst | LANIKOWORKS" />
+<meta name="twitter:description" content="Anikó Lukácsovics is a Budapest-based lead financial analyst whose work combines business analytics with data visualization, graphic design, coding and process automation." />
+<meta name="twitter:image" content="https://lanikoworks.com/about-aniko.jpg" />
+<meta name="twitter:image:alt" content="Portrait of Anikó Lukácsovics" />
+
+<!-- Structured data: WebSite · Person · ProfilePage / CreativeWork (linked by @id) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://lanikoworks.com/#website",
+      "url": "https://lanikoworks.com/",
+      "name": "LANIKOWORKS"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://lanikoworks.com/#person",
+      "name": "Anikó Lukácsovics",
+      "url": "https://lanikoworks.com/about.html",
+      "image": "https://lanikoworks.com/about-aniko.jpg",
+      "jobTitle": "Lead Financial Analyst",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Budapest",
+        "addressCountry": "HU"
+      },
+      "knowsAbout": [
+        "Financial analysis",
+        "Business analytics",
+        "Data visualization",
+        "Information design",
+        "Graphic design",
+        "Creative coding",
+        "Process automation"
+      ],
+      "sameAs": [
+        "https://github.com/l-aniko",
+        "https://www.linkedin.com/in/anikolukacsovics/",
+        "https://www.behance.net/lanikoworks"
+      ]
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://lanikoworks.com/about.html#profilepage",
+      "url": "https://lanikoworks.com/about.html",
+      "name": "About Anikó Lukácsovics",
+      "isPartOf": {
+        "@id": "https://lanikoworks.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://lanikoworks.com/#person"
+      }
+    }
+  ]
+}
+</script>
 <style>
 :root{
   --paper:#f4f1ea; --ink:#151515; --muted:#6e6b66; --line:#c9c5bd;
@@ -52,6 +114,7 @@ header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rg
 .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;margin-bottom:24px}
 h1{margin:0;max-width:760px;font-size:clamp(52px,5.8vw,88px);line-height:.92;letter-spacing:-.055em;font-weight:800}
 .hero-copy{margin:52px 0 0;max-width:720px;font-size:18px;color:#373532}
+.hero-copy+.hero-copy{margin-top:16px}
 .portrait-wrap{grid-area:portrait;display:flex;justify-content:flex-start;align-items:flex-end;align-self:end;margin-top:0}
 .portrait{display:block;width:200px;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border:1px solid var(--line);background:var(--card)}
 .about-sections{padding-bottom:80px}
@@ -73,19 +136,20 @@ footer{padding:44px 0 72px}
 .footer-links a{font-size:12px;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding-bottom:3px}
 @media(max-width:920px){
   .shell{width:min(calc(100% - 30px),var(--max))}
-  .nav{align-items:flex-start}
-  .navlinks{gap:12px}
+  .nav{min-height:0;padding:12px 0 11px;flex-wrap:wrap;align-items:baseline;row-gap:8px}
+  .navlinks{width:100%;justify-content:flex-start;gap:5px 14px}
   .about-hero{padding:72px 0 48px}
   .hero-grid{grid-template-columns:1fr;grid-template-areas:'copy' 'portrait';gap:32px;padding-right:0}
   .portrait-wrap{justify-content:flex-start;padding-top:0}
   .portrait{width:190px}
   .about-row{grid-template-columns:1fr;gap:18px;min-height:auto;padding:44px 0}
+  .section-copy{transform:none}
   .section-num{font-size:64px}
   .footer-grid{align-items:flex-start;flex-direction:column}
   .footer-links{justify-content:flex-start}
 }
 @media(max-width:560px){
-  .brand{font-size:11px} .navlinks a{font-size:10px} .navlinks{gap:9px}
+  .brand{font-size:11px} .navlinks a{font-size:10px} .navlinks{gap:5px 12px}
   h1{font-size:56px} .hero-copy{font-size:18px} .portrait{width:100%}
   h2{font-size:43px} .section-copy p{font-size:17px}
 }
@@ -95,7 +159,7 @@ footer{padding:44px 0 72px}
 .consent-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}
 .consent-copy{max-width:470px;font-size:13px;color:#373532}
 .consent-copy strong{display:block;margin-bottom:5px;color:var(--ink);font-size:14px}
-.consent-actions{display:flex;gap:10px;flex-shrink:0}
+.consent-copy a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px;white-space:nowrap}.consent-copy a:hover{color:var(--ink)}.consent-actions{display:flex;gap:10px;flex-shrink:0}
 .consent-btn{appearance:none;border:1px solid var(--ink);padding:10px 14px;font:inherit;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;background:transparent;color:var(--ink)}
 .consent-btn.accept{background:var(--ink);color:var(--paper)}
 @media(max-width:680px){.consent-banner{left:15px;right:15px;bottom:15px}.consent-inner{align-items:stretch;flex-direction:column;gap:16px}.consent-actions{flex-wrap:wrap}}
@@ -109,7 +173,7 @@ footer{padding:44px 0 72px}
 <body>
 <div class="consent-banner" id="analytics-consent" role="dialog" aria-live="polite" aria-label="Analytics preferences">
   <div class="consent-inner">
-    <div class="consent-copy"><strong>Analytics preferences</strong>I use Google Analytics to understand how visitors use this portfolio. Analytics is optional and is disabled unless you accept it.</div>
+    <div class="consent-copy"><strong>Analytics preferences</strong>I use Google Analytics to understand how visitors use this portfolio. Analytics is optional and is disabled unless you accept it. <a class="consent-link" href="/privacy.html">Privacy Policy</a></div>
     <div class="consent-actions">
       <button class="consent-btn" id="necessary-only" type="button">Only necessary</button>
       <button class="consent-btn accept" id="accept-analytics" type="button">Accept analytics</button>
@@ -119,12 +183,12 @@ footer{padding:44px 0 72px}
 
 <header>
   <div class="shell nav">
-    <a class="brand" href="index.html#top">ANIKÓ LUKÁCSOVICS / PORTFOLIO</a>
+    <a class="brand" href="/#top">ANIKÓ LUKÁCSOVICS / PORTFOLIO</a>
     <nav class="navlinks">
-      <a href="index.html#visual">01 Visual</a>
-      <a href="index.html#dataviz">02 Data Viz</a>
-      <a href="index.html#business-analytics">03 Business Analytics</a>
-      <a href="index.html#automation">04 Automation</a>
+      <a href="/#visual">01 Visual</a>
+      <a href="/#dataviz">02 Data Viz</a>
+      <a href="/#business-analytics">03 Business Analytics</a>
+      <a href="/#automation">04 Automation</a>
       <a class="active" href="about.html" aria-current="page">05 About</a>
     </nav>
   </div>
@@ -136,6 +200,7 @@ footer{padding:44px 0 72px}
     <div>
       <div class="eyebrow">About</div>
       <h1>Some questions need a dashboard. Others need something else.</h1>
+      <p class="hero-copy">I'm Anikó Lukácsovics, a lead financial analyst.</p>
       <p class="hero-copy">Finance and analytics came first. Visual thinking, code and automation followed — mostly because I kept getting curious about what else I could do with the same problems.</p>
       <p class="about-location">Based in Budapest, Hungary</p>
     </div>
@@ -195,6 +260,7 @@ footer{padding:44px 0 72px}
       <a href="mailto:aniko.lukacsovics@gmail.com">Email</a>
     
         <a href="https://github.com/l-aniko" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.behance.net/lanikoworks" target="_blank" rel="noopener noreferrer">Behance</a>
         <a href="privacy.html">Privacy Policy</a>
         <button type="button" class="footer-cookie-settings" data-cookie-settings>Cookie Settings</button>
 </div>
@@ -204,45 +270,6 @@ footer{padding:44px 0 72px}
 
 
 
-<script>
-(function () {
-  const banner = document.getElementById('analytics-consent');
-  const accept = document.getElementById('accept-analytics');
-  const necessary = document.getElementById('necessary-only');
-  const key = 'portfolio_analytics_consent';
-  if (!banner || !accept || !necessary) return;
-
-  function choice() {
-    try { return localStorage.getItem(key); } catch (error) { return null; }
-  }
-  function setChoice(value) {
-    try { localStorage.setItem(key, value); } catch (error) {}
-    window.dataLayer = window.dataLayer || [];
-    if (typeof window.gtag === 'function') {
-      window.gtag('consent', 'update', { analytics_storage: value });
-    } else {
-      window.dataLayer.push(['consent', 'update', { analytics_storage: value }]);
-    }
-    banner.classList.remove('is-visible');
-  }
-  const saved = choice();
-  if (saved === 'granted' || saved === 'denied') {
-    if (saved === 'granted') {
-      if (typeof window.gtag === 'function') window.gtag('consent', 'update', { analytics_storage: 'granted' });
-    }
-  } else {
-    banner.classList.add('is-visible');
-  }
-  accept.addEventListener('click', function () { setChoice('granted'); });
-  necessary.addEventListener('click', function () { setChoice('denied'); });
-  document.querySelectorAll('[data-cookie-settings]').forEach(function (button) {
-    button.addEventListener('click', function () {
-      banner.classList.add('is-visible');
-      accept.focus({ preventScroll: true });
-    });
-  });
-})();
-</script>
 
 </body>
 </html>
