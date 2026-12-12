@@ -1268,6 +1268,25 @@
       margin-top:72px;
     }
 
+    /* Behance link after the poster series: same type as the .back link. */
+    .print-link{
+      display:inline-block;
+      margin-top:56px;
+      font-size:12px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      color:var(--muted);
+      border-bottom:1px solid transparent;
+      padding-bottom:3px;
+      transition:.2s ease;
+    }
+
+    .print-link:hover,
+    .print-link:focus-visible{
+      color:var(--ink);
+      border-bottom-color:currentColor;
+    }
+
     /* RESPONSIVE */
 
     @media(max-width:920px){
@@ -1438,6 +1457,10 @@
         grid-template-columns:1fr;
         gap:40px;
         margin-top:56px;
+      }
+
+      .print-link{
+        margin-top:40px;
       }
 
       .outcome{
@@ -2156,6 +2179,13 @@
               </figure>
 
             </div>
+
+            <a
+              class="print-link"
+              href="https://www.behance.net/gallery/254964647/Sakura-After-Dark-1200-Years-of-Spring"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View on Behance ↗</a>
 
           </div>
 

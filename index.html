@@ -446,6 +446,28 @@
       transition:opacity .25s ease;
     }
 
+    /* Sakura card: same 94px height as the single-link cards. The title stays on
+       one line (ellipsis) next to the stacked links; the hover image covers the card. */
+    .project-dual{
+      height:94px;
+    }
+
+    .project-dual .project-content{
+      min-width:0;
+    }
+
+    .project-dual h3{
+      white-space:nowrap;
+      overflow:hidden;
+      text-overflow:ellipsis;
+    }
+
+    .project-dual::before{
+      background-size:cover;
+      background-position:center;
+      background-repeat:no-repeat;
+    }
+
     /* Sakura card: the hover image keeps both project links visible on top. */
     .visual-project .project-links{
       position:relative;
@@ -895,7 +917,7 @@
                  style="--project-image:url('sakura-hover.jpg')">
 
               <div class="project-content">
-                <h3>Sakura After Dark — Interactive Data Story</h3>
+                <h3 title="Sakura After Dark — Interactive Data Story">Sakura After Dark — Interactive Data Story</h3>
                 <p>React · D3.js · Vite</p>
               </div>
 
